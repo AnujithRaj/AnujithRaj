@@ -1,16 +1,60 @@
-## Hi there 👋
+👋 Hi, I’m Ajit Kumar
 
-<!--
-**AnujithRaj/AnujithRaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist | MCA Student | Data Science & AI Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m an MCA student passionate about Data Science, Artificial Intelligence, and solving real-world problems through data and technology.
+
+👨‍💻 About Me
+
+* 🎓 MCA Student
+* 📊 Focused on Data Science and Artificial Intelligence
+* 🐍 Learning Python for Data Analysis
+* 🗄️ Practicing SQL and Database Management
+* 🤖 Exploring Machine Learning
+* 🚀 Building practical projects and improving my technical skills
+
+🛠️ Technical Skills
+
+Programming Languages
+
+* Python, SQL, C++, Java, C
+
+Data Science & Analytics
+
+* NumPy, Pandas, Statistics, Data Visualization
+
+Databases
+
+* MySQL, Microsoft SQL Server
+
+Tools
+
+* Jupyter Notebook, VS Code, Git, GitHub, Excel, Power BI
+
+📚 Learning & Practice
+
+* Python-Journey
+* SQL-Journey
+* Data-Science-Journey
+* DSA-Journey
+* Java-Journey
+* cpp-Journey
+
+🎯 Current Goals
+
+* Master Python for Data Science
+* Strengthen SQL and Statistics
+* Learn Machine Learning
+* Build real-world Data Science projects
+* Become industry-ready for Data Science opportunities
+
+🤝 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/anujith-raj/
+* GitHub: https://github.com/AnujithRaj
+
+⸻
+
+⭐ Thanks for visiting my profile! Always learning, building, and growing.
