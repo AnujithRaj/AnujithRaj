@@ -1,6 +1,6 @@
 👋 Hi, I’m Ajit Kumar
 
-Aspiring Data Scientist | MCA Student | Data Science & AI Enthusiast
+MCA Student | Data Science & AI Learner | Python | SQL | Machine Learning
 
 Welcome to my GitHub profile! 🚀
 
@@ -17,44 +17,68 @@ I’m an MCA student passionate about Data Science, Artificial Intelligence, and
 
 🛠️ Technical Skills
 
-Programming Languages
+💻 Programming Languages & Technologies
 
-* Python, SQL, C++, Java, C
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,c,mysql,git,github,vscode" />
+</p>
 
-Data Science & Analytics
+📊 Data Science & Analytics
 
-* NumPy, Pandas, Statistics, Data Visualization
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
-Databases
+Core Concepts: Statistics, Data Analysis, Data Visualization, Machine Learning Fundamentals
 
-* MySQL, Microsoft SQL Server
+🗄️ Databases
 
-Tools
+* MySQL
+* Microsoft SQL Server
 
-* Jupyter Notebook, VS Code, Git, GitHub, Excel, Power BI
+🔧 Development Tools
 
-📚 Learning & Practice
+* Jupyter Notebook
+* VS Code
+* Git & GitHub
+* Microsoft Excel
+* Power BI
 
-* Python-Journey
-* SQL-Journey
-* Data-Science-Journey
-* DSA-Journey
-* Java-Journey
-* cpp-Journey
+📚 Learning & Practice Repositories
 
-🎯 Current Goals
+Repository	Focus
+Python-Journey	Python Programming
+SQL-Journey	SQL & Databases
+Data-Science-Journey	Data Science & ML
+DSA-Journey	Data Structures & Algorithms
+Java-Journey	Java Programming
+cpp-Journey	C++ Programming
 
-* Master Python for Data Science
-* Strengthen SQL and Statistics
-* Learn Machine Learning
-* Build real-world Data Science projects
-* Become industry-ready for Data Science opportunities
+🎯 Current Learning Goals
+
+* Strengthen Python for Data Science
+* Improve SQL and Statistical Analysis
+* Learn Machine Learning Algorithms
+* Build End-to-End Data Science Projects
+* Develop Practical Problem-Solving Skills
+* Prepare for Data Science Internship Opportunities
 
 🤝 Connect With Me
 
-* LinkedIn: https://www.linkedin.com/in/anujith-raj/
-* GitHub: https://github.com/AnujithRaj
+<p align="left">
+  <a href="https://www.linkedin.com/in/anujith-raj/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/AnujithRaj">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ⸻
 
-⭐ Thanks for visiting my profile! Always learning, building, and growing.
+⭐ Thanks for visiting my profile!
+
+Always Learning | Always Building | Always Improving 🚀
