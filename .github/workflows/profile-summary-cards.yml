@@ -20,6 +20,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          NAME: "Anujith"
           BRANCH_NAME: "main"
           UTC_OFFSET: 5.5
           AUTO_PUSH: true
