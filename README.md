@@ -187,16 +187,23 @@ More projects will be added as I continue learning and building.
 ⸻
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnujithRaj&show_icons=true&theme=tokyonight&hide_border=true&custom_title=Anujith's%20GitHub%20Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnujithRaj&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile Details"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AnujithRaj&theme=tokyonight&hide_border=true" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Top Languages by Repository"/>
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Top Languages by Commit"/>
 </p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub Stats"/>
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Productive Time"/>
+</p>
+
 
 ---
 
