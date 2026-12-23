@@ -198,6 +198,38 @@ More projects will be added as I continue learning and building.
   <img src="https://streak-stats.demolab.com?user=AnujithRaj&theme=tokyonight&hide_border=true" />
 </p>
 
+---
+
+## 🧩 LeetCode Progress
+
+<p align="center">
+  <a href="https://leetcode.com/u/Anujith-Raj/">
+    <img src="https://leetcard.jacoblin.cool/Anujith-Raj?theme=dark&ext=activity" alt="Anujith's LeetCode Statistics" />
+  </a>
+</p>
+
+---
+
+## 🏆 HackerRank Achievements
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/Anujith_raj">
+    <img src="https://img.shields.io/badge/HackerRank-View%20My%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/Anujith_raj">
+    <img src="https://img.shields.io/badge/Python-Practice-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/Anujith_raj">
+  <img src="https://img.shields.io/badge/SQL-MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+</a>
+  <a href="https://www.hackerrank.com/profile/Anujith_raj">
+    <img src="https://img.shields.io/badge/Problem%20Solving-Practice-6C5CE7?style=flat-square"/>
+  </a>
+</p>
+
 ⸻
 
 🐍 Contribution Activity
