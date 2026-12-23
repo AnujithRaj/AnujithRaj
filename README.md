@@ -186,12 +186,14 @@ More projects will be added as I continue learning and building.
 
 ⸻
 
-📊 GitHub Statistics
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnujithRaj&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnujithRaj&show_icons=true&theme=tokyonight&hide_border=true&custom_title=Anujith's%20GitHub%20Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnujithRaj&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AnujithRaj&theme=tokyonight&hide_border=true" />
 </p>
